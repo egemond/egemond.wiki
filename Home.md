@@ -1,0 +1,1 @@
+Welcome to the documentation and user guide of Egemond. Here you can learn how to set up, configure and deploy Egemond and how to use it.

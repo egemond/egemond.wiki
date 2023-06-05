@@ -1,5 +1,8 @@
 The settings page allows you to modify your user account. You can modify your user account details or language. To switch between these two settings, select the desired tab on the top of the page.
 
+## Theme
+To change your preferred theme, select the **Theme** tab and select either **Light** or **Dark**.
+
 ## User account
 ![User account settings](https://user-images.githubusercontent.com/60735691/234907503-10abdd0b-0cba-4bae-a7a5-6e146659fb30.png)
 

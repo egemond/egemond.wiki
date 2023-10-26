@@ -12,3 +12,4 @@ Egemond is configured using environment variables. These can be either defined d
 | `ENVIRONMENT` | Can be set to `development` or `production`. If set to `production`, the Same Origin Policy will be enforced. | `production` |
 | `ENABLE_SIGNUP` | Whether or not to allow signing up. | `false` |
 | `MASTER_PASSWORD` | A password that must be entered when signing up. It is used to prevent unauthorized sign ups. Required when `ENABLE_SIGNUP` is set to `true`. | - |
+| `TOTP_ALGORITHM` | Hashing algorithm for two-factor authentication. | `SHA1` |

@@ -13,7 +13,7 @@ When you select the currency you will be redirected to the overview of your fina
 > To allow signing up, signing up must be enabled and the master password must be set in your Egemond configuration.
 
 ## Sign in
-When you open Egemond in your web browser, a sign up page opens by default if you are not already signed in. Enter your credentials and click the **Sign In** button to sign in. You will be redirected to the overview of your financial activity.
+When you open Egemond in your web browser, a sign up page opens by default if you are not already signed in. Enter your credentials and click the **Sign In** button to sign in. If two-factor authentication is enabled for your account, you will also need to enter a one-time password from your authenticator app. After you sign in, you will be redirected to the overview of your financial activity.
 
 ## Add to home screen
 You can add Egemond to the home screen of your mobile or tablet device.
